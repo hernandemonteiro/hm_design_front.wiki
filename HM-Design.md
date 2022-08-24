@@ -1,14 +1,14 @@
 # Welcome to the hm_design!
 
-### Sumary 1.0:
+### Sumary:
 
-   1.0 - Sumary;
-   2.0 - Project infos;
-   3.0 - Description;
+   1 - Sumary;
+   2 - Project infos;
+   3 - Description;
    * - Dev Notes;
 
 
-### Project infos 2.0:
+### Project infos:
 
   Dependences:
 
@@ -25,7 +25,7 @@
 
   Author: Hernande Monteiro;
 
-### Description 3.0:
+### Description:
 
 this project are a e-commerce for marketing products.
 

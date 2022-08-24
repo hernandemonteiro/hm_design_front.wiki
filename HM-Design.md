@@ -1,4 +1,4 @@
-# Welcome to the hm_design wiki!
+# Welcome to the hm_design!
 
 ### Sumary 1.0:
 

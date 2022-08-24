@@ -31,4 +31,4 @@ this project are a e-commerce for marketing products.
 
 ## Dev Notes *:
 
-this wiki stay in development.
+this wiki is under development

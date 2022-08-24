@@ -2,10 +2,11 @@
 
 ### Sumary:
 
-   1 - Sumary;
-   2 - Project infos;
-   3 - Description;
-   * - Dev Notes;
+  Sumary:
+
+    2 - Project infos;
+    3 - Description;
+    * - Dev Notes;
 
 
 ### Project infos:
